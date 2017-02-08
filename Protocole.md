@@ -56,7 +56,7 @@ Est-ce que cette toile de confiance est satisfaisante ? Il n'est pas possible d'
 
 La monnaie de test [gtest](http://gtest.duniter.fr) nécessite de passer par le forum pour se faire identifier et certifié par au moins trois personnes à distance d'au moins trois certificats les uns des autres, où chaque membre peut certifier une autre personne par jour, et la durée de vie des certificats est d'un mois (ce qui est particulièrement compliqué pour un réseau de plus de 100 personnes). Ce qui donne lieu à des durées de certifications d'au moins une semaine...
 
-Question : Doit-on utiliser cette monnaie, ou faut-il choisir d'autres paramètres pour l'expérimentation ?
+Question : [Doit-on utiliser cette monnaie, ou faut-il choisir d'autres paramètres pour l'expérimentation ?](https://github.com/MonnaieLibreLille/experimentation/issues/3)
 
 # Évaluation
 
@@ -67,4 +67,4 @@ Il est important de pouvoir observer les échanges pour quantifier les critères
 - types et montant des échanges appropriés à cette monnaie
 
 Questions : 
-- est-ce qu'il est possible de récupérer ces informations à partir d'un serveur duniter, ou bien on doit demander aux membres de nous fournir un compte rendu
+- est-ce qu'il est possible de [récupérer ces informations à partir d'un serveur duniter](https://github.com/MonnaieLibreLille/experimentation/issues/2), ou bien on doit demander aux membres de nous fournir un compte rendu
