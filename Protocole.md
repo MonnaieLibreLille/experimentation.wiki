@@ -12,48 +12,59 @@ Pour plus de détails, voir le [wiki de la formation](https://github.com/monnaie
 
 # Cadre de l'expérimentation
 
-Le logiciel duniter, par le biais d'internet, permet à n'importe qui de lancer une monnaie libre n'importe où et n'importe quand.
+Le logiciel [duniter](http://www.duniter.fr/), par le biais d'internet, permet à n'importe qui de lancer une monnaie libre n'importe où et n'importe quand.
 
-Il est toujours en version de test, mais le protocole ne changera pas avant la version de production prévue à la fin de l'année 2017.
+Il est toujours en version de test utilisateur, mais le code ne changera pas avant la version de production prévue à la fin de l'année 2017.
 
-Toutefois, il n'est pas possible d'échanger un montant de monnaie libre vers une autre monnaie, car les paramètres entre deux monnaies diffèrent (nombre de participants, masse monétaire, etc.), procéder à un tel échange induirait un déséquilibre dans la monnaie cible.
+Pour définir le cadre de l'expérimentation, nous nous inspirons de pratiques déjà existantes sur les [monnaies locales complémentaires](http://monnaie-locale-complementaire-citoyenne.net/) et sur le [SEL](https://fr.wikipedia.org/wiki/Syst%C3%A8me_d%27%C3%A9change_local)
 
-**Ce qui veut dire que les expérimentateurs risquent à terme de se retrouver seuls utilisateurs d'une monnaie libre face à une monnaie de production qui aura profité de cette expérimentation pour être correctement paramétrée**
+# Risques de l'expérimentation
 
-Ce qui veut dire que la version de test va évoluer avec le temps, et que la monnaie de production
+Comme toute expérimentation, les expérimentateurs sont les premiers aventuriers dans une expédition qui peut comporter des risques :
 
-Pour se faire, nous nous inspirons de pratiques déjà existantes sur les [monnaies locales complémentaires](http://monnaie-locale-complementaire-citoyenne.net/) et sur le [SEL](https://fr.wikipedia.org/wiki/Syst%C3%A8me_d%27%C3%A9change_local)
+- cette monnaie de test est éternelle mais risque d'avoir moins d'utilisateurs que la future monnaie de production, car cette dernière va profiter de paramètres issus de cette expérimentation qui ne sont pas modifiables dans une monnaie libre.
+- d'autres risques sont à pourvoir, c'est pourquoi il est préférable d'utiliser la monnaie pour réaliser des petits échanges (nous déconseillons de changer tout un modèle économique d'une activité économique comme la production de biens)
+
+Question: Faut-il prévoir un budget pour payer les gens afin de les inciter à participer ?
 
 # Identification des réseaux d'échange
 
 ## Théorie
 
 Un réseau est constitué de
-- noeuds : personne ou organisation offrant ou sollicitant des services ou des biens
+- noeuds : membre de la monnaie ou organisation offrant ou sollicitant des services ou des biens
 - arrêtes orientées : offre de service ou de bien possibles d'un noeud vers un autre noeud. Cette offre est catégorisée par la nature de l'échange (pain, cours de guitare), et a à différentes instants, un poids qui correspond au montant de l'échange (5 unités de monnaie, etc.)
 - puit : noeud qui empêche la monnaie de circuler en ne sollicitant pas d'échanges.
 
 ## Pratique
 
+- constituer des animateurs qui vont sensibiliser les futurs noeuds sur la théorie de la monnaie par le biais du jeu [geconimicus](http://geconomicus.glibre.org/) et les former à [utiliser duniter, sakia ou cesium](http://www.duniter.fr/utiliser/)
 - cibler les échanges réels : la toile de confiance doit s'étendre vis à vis d'offres et de sollicitations d'échange réelles
   + échanges de services entre membres d'un espace de coworking
   + vente de pain entre un boulanger et ses clients et livraison de viennoiseries entre clients
 - éviter les puits : tout nouveau participant doit offrir et solliciter 3 types d'échanges durant les deux premières semaines
 
-Pour aider les participants à identifier les échanges possibles, il peut être utile de développer un annuaire de services et de biens comme le bon coin par exemple.
+Pour aider les participants à identifier les échanges possibles, il peut être utile de [développer un annuaire de services et de biens comme le bon coin par exemple](https://github.com/MonnaieLibreLille/experimentation/issues/1)
 
-### Gestion des inscriptions
+### Gestion des membres
 
-Le logiciel duniter utiliser une toile de confiance pour fonctionner, où tout nouveau participant doit se faire certifier par X personnes qui sont à une distance d'au moins Y entre elles de par leurs certifications.
+Le logiciel duniter utilise une toile de confiance pour fonctionner, où tout nouveau participant doit se faire certifier par X personnes qui sont à une distance d'au moins Y entre elles de par leurs certifications.
 
 X et Y sont paramétrables.
 
-Est-ce que cette toile de confiance est satisfaisante ? Il n'est pas possible d'avoir un système parfait, mais il faut tendre
+Est-ce que cette toile de confiance est satisfaisante ? Il n'est pas possible d'avoir un système parfait, mais il faut tendre vers quelque chose qui contribue à un maximum d'équilibre monétaire pour tous. Et la marge est énorme comparé au système monétaire traditionnel.
 
-Un réseau d'échange doit être modélisable.
+La monnaie de test [gtest](http://gtest.duniter.fr) nécessite de passer par le forum pour se faire identifier et certifié par au moins trois personnes à distance d'au moins trois certificats les uns des autres, où chaque membre peut certifier une autre personne par jour, et la durée de vie des certificats est d'un mois (ce qui est particulièrement compliqué pour un réseau de plus de 100 personnes). Ce qui donne lieu à des durées de certifications d'au moins une semaine...
+
+Question : Doit-on utiliser cette monnaie, ou faut-il choisir d'autres paramètres pour l'expérimentation ?
 
 # Évaluation
 
-L'évaluation se fera à l'aide d'un suivi des échanges
+Il est important de pouvoir observer les échanges pour quantifier les critères suivants
 
-- suivi journalier
+- masse critique
+- fréquence de création adéquate (journalière, hebdomadaire, etc.)
+- types et montant des échanges appropriés à cette monnaie
+
+Questions : 
+- est-ce qu'il est possible de récupérer ces informations à partir d'un serveur duniter, ou bien on doit demander aux membres de nous fournir un compte rendu
