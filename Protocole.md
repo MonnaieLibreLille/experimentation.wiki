@@ -66,5 +66,6 @@ Il est important de pouvoir observer les échanges pour quantifier les critères
 - fréquence de création adéquate (journalière, hebdomadaire, etc.)
 - types et montant des échanges appropriés à cette monnaie
 
-Questions : 
-- est-ce qu'il est possible de [récupérer ces informations à partir d'un serveur duniter](https://github.com/MonnaieLibreLille/experimentation/issues/2), ou bien on doit demander aux membres de nous fournir un compte rendu
+Cette observation doit servir également à motiver les membres de la monnaie, ainsi que toute personne curieuse de voir l'évolution de l'expérimentation
+
+Question : est-ce qu'il est possible de [récupérer ces informations à partir d'un serveur duniter](https://github.com/MonnaieLibreLille/experimentation/issues/2), ou bien on doit demander aux membres de nous fournir un compte rendu
