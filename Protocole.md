@@ -38,7 +38,7 @@ Un réseau est constitué de
 
 ## Pratique
 
-- constituer des animateurs qui vont sensibiliser les futurs noeuds sur la théorie de la monnaie par le biais du jeu [geconimicus](http://geconomicus.glibre.org/) et les former à [utiliser duniter, sakia ou cesium](http://www.duniter.fr/utiliser/)
+- constituer des animateurs qui vont sensibiliser les futurs noeuds sur la théorie de la monnaie par le biais du jeu [geconimicus](http://geconomicus.glibre.org/) et les former à [utiliser cesium, sakia et duniter](http://www.duniter.fr/utiliser/)
 - cibler les échanges réels : la toile de confiance doit s'étendre vis à vis d'offres et de sollicitations d'échange réelles
   + échanges de services entre membres d'un espace de coworking
   + vente de pain entre un boulanger et ses clients et livraison de viennoiseries entre clients
