@@ -8,11 +8,11 @@ L'expérimentation vise à évaluer la faisabilité d'une version de test de la 
 - empêche les fraudes et la fausse monnaie
 - ne dépend pas d'un organisme décisionnel comme les banques
 
-Le logiciel duniter, par le biais d'internet, permet à n'importe qui de lancer une monnaie libre n'importe où et n'importe quand.
-
 Pour plus de détails, voir le [wiki de la formation](https://github.com/monnaielibrelille/formation/wiki)
 
 # Cadre de l'expérimentation
+
+Le logiciel duniter, par le biais d'internet, permet à n'importe qui de lancer une monnaie libre n'importe où et n'importe quand.
 
 Il est toujours en version de test, mais le protocole ne changera pas avant la version de production prévue à la fin de l'année 2017.
 
