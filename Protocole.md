@@ -5,11 +5,14 @@ L'expérimentation vise à évaluer la faisabilité d'une version de test de la 
 - équitable dès sa création (pourcentage de la masse monétaire distribuée équitablement à tous les participants), contrairement à la monnaie traditionnelle créé à partir des crédits bancaires
 - facilite la circulation et les échanges (la monnaie redevient plus un moyen de vivre qu'une nécessité pour vivre)
 - empêche l'inflation de la monnaie (hausse de sa valeur)
+- empêche les fraudes et la fausse monnaie
 - ne dépend pas d'un organisme décisionnel comme les banques
 
 Le logiciel duniter, par le biais d'internet, permet à n'importe qui de lancer une monnaie libre n'importe où et n'importe quand.
 
 Pour plus de détails, voir le [wiki de la formation](https://github.com/monnaielibrelille/formation/wiki)
+
+# Cadre de l'expérimentation
 
 Il est toujours en version de test, mais le protocole ne changera pas avant la version de production prévue à la fin de l'année 2017.
 
