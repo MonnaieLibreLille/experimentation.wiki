@@ -62,7 +62,7 @@ Question : [Doit-on utiliser cette monnaie, ou faut-il choisir d'autres paramèt
 
 Il est important de pouvoir observer les échanges pour quantifier les critères suivants
 
-- masse critique
+- masse critique : à parti de combien d'utilisateurs la monnaie libre devient populaire ?
 - fréquence de création adéquate (journalière, hebdomadaire, etc.)
 - types et montant des échanges appropriés à cette monnaie
 
