@@ -42,7 +42,7 @@ Un réseau est constitué de
 - cibler les échanges réels : la toile de confiance doit s'étendre vis à vis d'offres et de sollicitations d'échange réelles
   + échanges de services entre membres d'un espace de coworking
   + vente de pain entre un boulanger et ses clients et livraison de viennoiseries entre clients
-- éviter les puits : tout nouveau participant doit offrir et solliciter 3 types d'échanges durant les deux premières semaines
+- éviter les puits ? Tout nouveau participant doit offrir et solliciter 3 types d'échanges durant les deux premières semaines, mais il peut être intéressant de voir les puits qui se forment dans une utilisation sans règles
 
 Pour aider les participants à identifier les échanges possibles, il peut être utile de [développer un annuaire de services et de biens comme le bon coin par exemple](https://github.com/MonnaieLibreLille/experimentation/issues/1)
 
