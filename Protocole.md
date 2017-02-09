@@ -5,7 +5,7 @@ L'expérimentation vise à évaluer la faisabilité d'une version de test de la 
 - équitable dès sa création (pourcentage de la masse monétaire distribuée équitablement à tous les participants), contrairement à la monnaie traditionnelle créé à partir des crédits bancaires
 - facilite la circulation et les échanges (la monnaie redevient plus un moyen de vivre qu'une nécessité pour vivre)
 - empêche l'inflation de la monnaie (hausse de sa valeur)
-- empêche les fraudes et la fausse monnaie
+- limite considérablement les fraudes et la fausse monnaie
 - ne dépend pas d'un organisme décisionnel comme les banques
 
 Pour plus de détails, voir le [wiki de la formation](https://github.com/monnaielibrelille/formation/wiki)
@@ -18,12 +18,12 @@ Il est toujours en version de test utilisateur, mais le code ne changera pas ava
 
 Pour définir le cadre de l'expérimentation, nous nous inspirons de pratiques déjà existantes sur les [monnaies locales complémentaires](http://monnaie-locale-complementaire-citoyenne.net/) et sur le [SEL](https://fr.wikipedia.org/wiki/Syst%C3%A8me_d%27%C3%A9change_local)
 
-# Risques de l'expérimentation
+## Risques
 
 Comme toute expérimentation, les expérimentateurs sont les premiers aventuriers dans une expédition qui peut comporter des risques :
 
 - cette monnaie de test est éternelle mais risque d'avoir moins d'utilisateurs que la future monnaie de production, car cette dernière va profiter de paramètres issus de cette expérimentation qui ne sont pas modifiables dans une monnaie libre.
-- d'autres risques sont à pourvoir, c'est pourquoi il est préférable d'utiliser la monnaie pour réaliser des petits échanges (nous déconseillons de changer tout un modèle économique d'une activité économique comme la production de biens)
+- d'autres risques imprévus sont à prévoir, c'est pourquoi il est préférable d'utiliser la monnaie pour réaliser des petits échanges (nous déconseillons de changer tout un modèle économique d'une activité économique comme la production de biens).
 
 Question: Faut-il prévoir un budget pour payer les gens afin de les inciter à participer ?
 
