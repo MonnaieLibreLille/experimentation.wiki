@@ -2,11 +2,14 @@ L'expérimentation vise à évaluer la faisabilité d'une version de test de la 
 
 # Description de la monnaie libre
 
-- équitable dès sa création (pourcentage de la masse monétaire distribuée équitablement à tous les participants), contrairement à la monnaie traditionnelle créé à partir des crédits bancaires
-- facilite la circulation et les échanges (la monnaie redevient plus un moyen de vivre qu'une nécessité pour vivre)
-- empêche l'inflation de la monnaie (hausse de sa valeur)
-- limite considérablement les fraudes et la fausse monnaie
-- ne dépend pas d'un organisme décisionnel comme les banques
+ | Monnaie dette (euro) | SEL | Monnaie libre
+-----|----------------------|-----|--------------
+Gérance | banques privées | admin sys ou utilisateurs | utilisateurs
+Création | crédit / intérêts | nouveau membre ou injection arbitraire | périodique et équitable
+usage | 95% numérique, sous condition du gérant | web ou papier | 95% numérique, billet à usage unique
+compte | coûte/rapporte intérêt, RIB/IBAN | // | distribué et à vie
+fraudes et fausse monnaie | oui | oui | non
+inflation | oui | non | non
 
 Pour plus de détails, voir le [wiki de la formation](https://github.com/monnaielibrelille/formation/wiki)
 
