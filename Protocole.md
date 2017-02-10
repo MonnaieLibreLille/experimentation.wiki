@@ -32,16 +32,16 @@ Question: Faut-il prévoir un budget pour payer les gens afin de les inciter à 
 
 # Identification des réseaux d'échange
 
-## Théorie
+## concepts
 
 Un réseau est constitué de
-- noeuds : membre de la monnaie ou organisation offrant ou sollicitant des services ou des biens
-- arrêtes orientées : offre de service ou de bien possibles d'un noeud vers un autre noeud. Cette offre est catégorisée par la nature de l'échange (pain, cours de guitare), et a à différentes instants, un poids qui correspond au montant de l'échange (5 unités de monnaie, etc.)
-- puit : noeud qui empêche la monnaie de circuler en ne sollicitant pas d'échanges.
+- membres : personne ou organisation offrant ou sollicitant des services ou des biens
+- échanges orientées : offre de service ou de bien possibles d'un membre vers un autre membre. Cette offre est catégorisée par la nature de l'échange (pain, cours de guitare), et a à différentes instants, un poids qui correspond au montant de l'échange (5 unités de monnaie, etc.)
+- puit : membre qui empêche la monnaie de circuler en ne sollicitant pas d'échanges.
 
 ## Pratique
 
-- constituer des animateurs/formateurs qui vont sensibiliser les futurs noeuds sur la théorie de la monnaie par le biais du jeu [geconimicus](http://geconomicus.glibre.org/) et les former à [utiliser cesium, sakia et duniter](http://www.duniter.fr/utiliser/)
+- constituer des animateurs/formateurs qui vont sensibiliser les futurs membres sur la théorie de la monnaie par le biais du jeu [geconimicus](http://geconomicus.glibre.org/) et les former à [utiliser cesium, sakia et duniter](http://www.duniter.fr/utiliser/)
 - cibler les échanges réels : la toile de confiance doit s'étendre vis à vis d'offres et de sollicitations d'échange réelles
   + échanges de services entre membres d'un espace de coworking
   + vente de pain entre un boulanger et ses clients et livraison de viennoiseries entre clients
