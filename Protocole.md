@@ -2,14 +2,14 @@ L'expérimentation vise à évaluer la faisabilité d'une version de test de la 
 
 # Description de la monnaie libre
 
- | Monnaie dette (euro) | SEL | Monnaie libre
------|----------------------|-----|--------------
-Gérance | banques privées | admin sys ou utilisateurs | utilisateurs
-Création | crédit / intérêts | nouveau membre ou injection arbitraire | périodique et équitable
-usage | 95% numérique, sous condition du gérant | web ou papier | 95% numérique, billet à usage unique
-compte | coûte/rapporte intérêt, RIB/IBAN | // | distribué et à vie
-fraudes et fausse monnaie | oui | oui | non
-inflation | oui | non | non
+| | Monnaie dette (euro) | SEL | Monnaie libre |
+|-|----------------------|-----|---------------|
+| Gérance | banques privées | admin sys ou utilisateurs | utilisateurs |
+| Création | crédit / intérêts | nouveau membre ou injection arbitraire | périodique et équitable |
+| Usage | 95% numérique, sous condition du gérant | web ou papier | 95% numérique, billet à usage unique |
+| Compte | coûte/rapporte intérêt, RIB/IBAN | // | distribué et à vie |
+| fraudes et fausse monnaie | oui | oui | non |
+| inflation | oui | non | non |
 
 Pour plus de détails, voir le [wiki de la formation](https://github.com/monnaielibrelille/formation/wiki)
 
